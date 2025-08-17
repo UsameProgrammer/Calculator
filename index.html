@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculator</title>
+</head>
+<body>
+    <div class="calculator">
+        <div class="container">
+            <div class="head">
+                <p class="result" id="result"></p>
+                <input type="text" class="operation" id="operation" readonly>
+            </div>
+            <div class="content">
+                <div>
+                    <div class="additional-operations">
+                        <button id="prc">%</button>
+                        <button id="res">CE</button>
+                        <button id="reset">C</button>
+                        <button id="half">1/X</button>
+                        <button id="pow">x&sup2;</button>
+                        <button id="sqr">2&radic;</button>
+                    </div>
+                    <div class="numbers">
+                        <button>9</button>
+                        <button>8</button>
+                        <button>7</button>
+                        <button>6</button>
+                        <button>5</button>
+                        <button>4</button>
+                        <button>3</button>
+                        <button>2</button>
+                        <button>1</button>
+                        <button>.</button>
+                        <button>0</button>
+                        <button id="pan">+/-</button>
+                    </div>
+                </div>
+                <div>
+                    <div class="basic-operations">
+                        <button id="backSpace">⌫</button>
+                        <button>/</button>
+                        <button id="mult">X</button>
+                        <button>-</button>
+                        <button>+</button>
+                        <button class="quality" id="quality">=</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
